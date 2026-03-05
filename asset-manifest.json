@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/vsee-waiting-room/static/css/main.7b31112d.css",
+    "main.js": "/vsee-waiting-room/static/js/main.e23d4c3d.js",
+    "index.html": "/vsee-waiting-room/index.html",
+    "main.7b31112d.css.map": "/vsee-waiting-room/static/css/main.7b31112d.css.map",
+    "main.e23d4c3d.js.map": "/vsee-waiting-room/static/js/main.e23d4c3d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7b31112d.css",
+    "static/js/main.e23d4c3d.js"
+  ]
+}
